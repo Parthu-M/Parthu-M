@@ -1,6 +1,6 @@
 # Majjiga Parthu
 
-**Full-Stack & AI Software Engineer**
+> Full-Stack & AI Software Engineer
 
 M.Tech Computer Science & Engineering candidate and B.Tech Information Technology
 graduate building accessible web products with React, TypeScript, FastAPI, Python,
