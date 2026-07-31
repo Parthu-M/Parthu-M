@@ -26,6 +26,13 @@ handling failure states, and automating the release checks.
 Live application links were verified on 26 July 2026. Render services on a free plan
 may need a short cold-start period.
 
+## Open-source work
+
+- **Menubar (Electron/TypeScript):** designed and submitted an idempotent teardown
+  API that releases owned windows, trays, timers, and scoped event listeners while
+  preserving caller-owned resources. [Issue #281](https://github.com/max-mapper/menubar/issues/281) ·
+  [PR #504 — under review](https://github.com/max-mapper/menubar/pull/504)
+
 ## Core stack
 
 - **Frontend:** React, TypeScript, JavaScript, Vite, Redux Toolkit, semantic HTML,
